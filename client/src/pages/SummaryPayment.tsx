@@ -190,7 +190,7 @@ export default function SummaryPayment() {
         <div className="max-w-5xl mx-auto">
           <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
             {/* Right Side - Service Details + Payment Methods */}
-            <div className="lg:col-span-2 space-y-6">
+            <div className="lg:col-span-2 space-y-6 order-2 lg:order-none">
               {/* Service Details */}
               <div className="bg-white rounded-lg shadow-md overflow-hidden">
                 <div className="p-4 md:p-6">
@@ -238,7 +238,7 @@ export default function SummaryPayment() {
             </div>
 
             {/* Left Side - Order Summary */}
-            <div className="lg:col-span-1">
+            <div className="lg:col-span-1 order-1 lg:order-none">
               <div className="bg-white rounded-lg shadow-md sticky top-20 overflow-hidden">
                 <div className="py-3 px-4 text-center" style={{ backgroundColor: '#e8f4fd' }}>
                   <h3 className="text-lg font-bold" style={{ color: primaryBlue }}>ملخص الطلب</h3>
